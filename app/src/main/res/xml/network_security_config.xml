@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    La API devuelve las portadas con "http://i.annihil.us/...".
+    Android 9+ bloquea HTTP por defecto, asi que se permite solo para ese dominio.
+    Todo lo demas (incluida la API) sigue exigiendo HTTPS.
+-->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">i.annihil.us</domain>
+    </domain-config>
+</network-security-config>

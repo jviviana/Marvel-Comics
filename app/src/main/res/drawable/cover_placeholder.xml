@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Portada generica: se muestra mientras carga, si falla o si el comic no tiene portada. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="300dp"
+    android:viewportWidth="200"
+    android:viewportHeight="300">
+    <path
+        android:fillColor="#FF2B2B2B"
+        android:pathData="M0,0h200v300h-200z" />
+    <path
+        android:fillColor="#FFB71C1C"
+        android:pathData="M0,0h200v56h-200z" />
+    <path
+        android:fillColor="#FF5A5A5A"
+        android:pathData="M60,120h80a6,6 0,0 1,6 6v68a6,6 0,0 1,-6 6h-80a6,6 0,0 1,-6 -6v-68a6,6 0,0 1,6 -6z" />
+    <path
+        android:fillColor="#FF2B2B2B"
+        android:pathData="M66,186l22,-30 16,20 12,-14 18,24z" />
+    <path
+        android:fillColor="#FF2B2B2B"
+        android:pathData="M122,142m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+</vector>

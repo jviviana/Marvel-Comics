@@ -34,6 +34,11 @@ android {
     buildFeatures {
         compose = true
     }
+    testOptions {
+        // En los tests del PC las clases de Android (como Log) están "vacías".
+        // Esto hace que devuelvan un valor por defecto en vez de lanzar error.
+        unitTests.isReturnDefaultValues = true
+    }
 }
 
 dependencies {
